@@ -1,0 +1,45 @@
+# Java build output
+/bin/
+/build/
+/target/
+/out/
+*.class
+
+# Packaged files
+*.war
+*.ear
+
+# Eclipse workspace metadata (keep .project and .classpath if you use Eclipse)
+.metadata/
+.recommenders/
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+db.properties
+database.properties
+config-local.properties
+
+# Local database exports / backups
+*.dmp
+*.bak
